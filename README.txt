@@ -8,6 +8,13 @@ FILES
   styles.css   Colours, fonts and layout
   app.js       Search, tabs, "show all talks", mobile menu, photo zoom
   img/         Web-sized copies of your photos (originals are untouched)
+  CNAME        Tells GitHub Pages the site's domain (rmjohn.in). Keep it.
+
+  Kept here but NOT published on the website:
+  Photos/                  Original, full-size photos
+  RMJohn.CV.Nov2026.docx   CV the site content came from
+  WebContact.gform         Google Form behind the contact form. Do not delete.
+  contact-form-email.gs    Copy of the script that emails form messages to you
 
 TO ADD A NEW PAPER / OP-ED / TALK / INTERVIEW
   Open data.js in any text editor, copy one line in the right list,
@@ -25,6 +32,6 @@ TO VIEW LOCALLY
   Double-click index.html. Fonts need an internet connection.
 
 TO PUBLISH
-  This is a standard static site. It can be hosted free on GitHub Pages,
-  Netlify or Cloudflare Pages, and the rmjohn.in domain (GoDaddy) pointed there.
-  Google Sites cannot host these files directly.
+  The site is hosted on GitHub Pages (repository rmj78/rmj78.github.io).
+  Publish only the site files listed above, never Photos, the CV or the
+  contact-form files.
