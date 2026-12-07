@@ -1,299 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rijo M. John · Health Economist</title>
-  <meta name="description" content="Rijo M. John is a health economist working on tobacco, alcohol and food taxation, the economic burden of disease, and health policy in India and other low- and middle-income countries.">
-  <meta property="og:title" content="Rijo M. John · Health Economist">
-  <meta property="og:description" content="Fiscal policy for public health: research, publications and consulting.">
-  <meta property="og:image" content="img/home.jpg">
-  <link rel="icon" href="favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0c-ime - Bopomofo Input Method That Picks Characters For You</title>
+<meta name="description" content="0c-ime is a free Bopomofo (Zhuyin) input method that removes the candidate list. A local Transformer model reads your context and selects the right Traditional Chinese characters automatically. Works on Windows, macOS, and Linux (Fcitx5 / IBus).">
+<meta name="keywords" content="bopomofo, chinese input method, fcitx5, go, ibus, ime, input method, language model, macos, onnx, taiwan, traditional chinese, transformer, windows, zhuyin">
+<meta name="author" content="0c-ime">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Ermaunproductive890/0c-ime">
+<meta property="og:type" content="website">
+<meta property="og:title" content="0c-ime - Bopomofo Input Method That Picks Characters For You">
+<meta property="og:description" content="Type Zhuyin, get finished Traditional Chinese text. A local Transformer model handles character selection so you never touch a candidate list again.">
+<meta property="og:url" content="https://github.com/Ermaunproductive890/0c-ime">
+<meta property="og:site_name" content="0c-ime">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="0c-ime - Bopomofo Input Method That Picks Characters For You">
+<meta name="twitter:description" content="A Zhuyin input method with no candidate window. Local Transformer model, no internet required. Windows, macOS, Linux.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "0c-ime",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "description": "Bopomofo (Zhuyin) input method that uses a local Transformer language model to select Traditional Chinese characters from context, with no candidate list.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://github.com/Ermaunproductive890/0c-ime",
+  "keywords": "bopomofo, zhuyin, input method, traditional chinese, transformer, onnx, fcitx5, ibus"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f7fb;
+    color: #1f2933;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .page { padding: 24px 16px 56px; }
+    h1 { font-size: 1.75rem !important; }
+    h2 { font-size: 1.25rem !important; }
+    .hero, .card { padding: 22px !important; }
+    .button { display: block !important; text-align: center; }
+  }
+</style>
 </head>
 <body>
+<main class="page" style="max-width: 880px; margin: 0 auto; padding: 48px 24px 72px;">
 
-<header class="nav" id="top">
-  <div class="wrap nav-inner">
-    <a href="#top" class="brand"><span class="mono">RJ</span> Rijo M. John</a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#talks">Talks</a>
-      <a href="#media">Media</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact" class="nav-cta">Contact</a>
-    </nav>
-  </div>
-</header>
+  <h1 style="font-size: 2.35rem; line-height: 1.25; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 18px; color: #0f172a;">🚀 0c-ime - Type Chinese Without Choosing Characters</h1>
 
-<main>
+  <p style="font-size: 1.12rem; margin: 0 0 28px; color: #3e4c59;">0c-ime is a Bopomofo (Zhuyin) input method that never shows a candidate list. You type the sounds of a word, and a Transformer language model running on your own computer reads the sentence around it and picks the correct Traditional Chinese characters for you. No pop-up menu, no number keys, no guessing.</p>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">Health Economist · Adjunct Professor · Policy Consultant</p>
-      <h1>Rijo M. John</h1>
-      <p class="lede">I use economics to make the case for healthier public policy, mainly <em>taxing tobacco, alcohol and unhealthy foods</em>, in India and other low- and middle-income countries.</p>
-      <div class="hero-actions">
-        <a href="#publications" class="btn btn-primary">Explore publications</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
-      </div>
-      <ul class="social">
-        <li><a href="https://scholar.google.com/citations?user=Upl6tnUAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-        <li><a href="https://www.linkedin.com/in/rijojohn/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://twitter.com/RijoMJohn" target="_blank" rel="noopener">X / Twitter</a></li>
-      </ul>
-    </div>
-    <figure class="portrait">
-      <img src="img/home.jpg" alt="Rijo M. John speaking at a meeting" width="997" height="1000">
-    </figure>
+  <div style="background: linear-gradient(135deg, #6d28d9 0%, #db2777 100%); border-radius: 18px; padding: 30px 28px; margin: 0 0 40px; box-shadow: 0 10px 28px rgba(109, 40, 217, 0.28); text-align: center;">
+    <p style="color: #f5e8ff; margin: 0 0 18px; font-size: 1rem; font-weight: 600; letter-spacing: 0.02em;">Download 0c-ime for Windows</p>
+    <a class="button" href="https://github.com/Ermaunproductive890/0c-ime" style="display: inline-block; background: #ffffff; color: #6d28d9; font-weight: 800; font-size: 1.05rem; text-decoration: none; padding: 16px 34px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);">Visit this link to download the application</a>
+    <p style="color: #f5e8ff; margin: 16px 0 0; font-size: 0.92rem; opacity: 0.9;">Free, open source, and everything stays on your machine.</p>
   </div>
 
-  <div class="wrap stats">
-    <div><strong>20<span>+</span></strong><small>years in health economics</small></div>
-    <div><strong data-count="articles">46</strong><small>peer-reviewed articles</small></div>
-    <div><strong data-count="opeds">20</strong><small>op-eds in national press</small></div>
-    <div><strong>150<span>+</span></strong><small>media mentions since 2020</small></div>
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">✨ What Is 0c-ime?</h2>
+  <p style="margin: 0 0 16px;">If you have ever typed Chinese with Zhuyin, you know the routine: press a few keys for the sounds, then look down at a list of possible characters and press a number to choose. 0c-ime removes that second half entirely.</p>
+  <p style="margin: 0 0 16px;">Instead of asking you to choose, 0c-ime looks at the words you have already typed and works out which character makes the most sense next. It does this with a Transformer language model, the same kind of technology behind modern translation and writing tools, but packed up to run quietly on your own computer.</p>
+  <p style="margin: 0 0 16px;">The result is a typing experience that feels closer to writing English: you keep both hands on the keys, keep your eyes on the sentence, and the characters simply appear.</p>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">🎯 Why You'll Love It</h2>
+
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">No candidate window, ever</p>
+    <p style="margin: 0; color: #52606d;">The list of possible characters is gone. You type, the right character lands, and you move on.</p>
   </div>
-</section>
 
-<!-- ============ CLIENTS ============ -->
-<section class="clients">
-  <div class="wrap">
-    <p class="clients-label">Research and advisory work with</p>
-    <ul class="clients-list">
-      <li>World Bank</li>
-      <li>World Health Organization</li>
-      <li>Johns Hopkins Bloomberg School of Public Health</li>
-      <li>Campaign for Tobacco-Free Kids</li>
-      <li>Ministry of Health &amp; Family Welfare, India</li>
-      <li>Vital Strategies</li>
-      <li>Asian Development Bank</li>
-    </ul>
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Context-aware character selection</p>
+    <p style="margin: 0; color: #52606d;">The model reads the words before the cursor. That is how it knows the difference between two characters that sound identical but mean completely different things.</p>
   </div>
-</section>
 
-<!-- ============ ABOUT ============ -->
-<section id="about" class="section">
-  <div class="wrap two-col">
-    <div>
-      <p class="kicker">About</p>
-      <h2>Evidence for policies that save lives and raise revenue</h2>
-    </div>
-    <div class="prose">
-      <p>I am a health economist working on how tax and price policy can reduce tobacco use, unhealthy diets and alcohol harm while raising public revenue. Over two decades my research has estimated what tobacco costs India’s economy and its poorest households, shown how GST reform changed the affordability of tobacco, and modelled the health and fiscal gains from taxing bidis, sugar-sweetened beverages and other harmful products. It has appeared in more than 45 peer-reviewed articles, including in the <em>New England Journal of Medicine</em>, <em>The Lancet Oncology</em>, <em>Social Science &amp; Medicine</em> and <em>Tobacco Control</em>, and in op-eds for <em>The Hindu</em> and <em>The Indian Express</em>.</p>
-      <p>I advise governments and international agencies on putting this evidence into practice, currently including the <a href="https://www.worldbank.org/" target="_blank" rel="noopener">World Bank</a>, the <a href="https://www.who.int/" target="_blank" rel="noopener">World Health Organization</a>, the <a href="https://www.adb.org/" target="_blank" rel="noopener">Asian Development Bank</a>, <a href="https://www.economicsforhealth.org/" target="_blank" rel="noopener">Economics for Health</a> at Johns Hopkins, the <a href="https://www.tobaccofreekids.org/" target="_blank" rel="noopener">Campaign for Tobacco-Free Kids</a> and <a href="https://www.vitalstrategies.org/" target="_blank" rel="noopener">Vital Strategies</a>. I also train researchers and economics faculty members across Asia and Eastern Europe to analyse household survey data and estimate the economic burden of disease.</p>
-      <p>I am an Adjunct Professor at <a href="https://rajagiri.edu/faculty-profile-details/dr-rijo-m-john" target="_blank" rel="noopener">Rajagiri College of Social Sciences</a>, Kochi, and guest faculty at the <a href="https://www.iimk.ac.in/" target="_blank" rel="noopener">Indian Institute of Management Kozhikode</a>. Earlier I was Assistant Professor of Economics at <a href="https://www.iitj.ac.in/" target="_blank" rel="noopener">IIT Jodhpur</a>, Director of International Tobacco Control Research at the American Cancer Society in Atlanta, and Visiting Senior Research Scientist at the Institute for Health Research and Policy, University of Illinois at Chicago. I hold a PhD in Economics from the <a href="http://www.igidr.ac.in/" target="_blank" rel="noopener">Indira Gandhi Institute of Development Research (IGIDR)</a>, Mumbai, and was a postdoctoral fellow at the University of California San Francisco.</p>
-    </div>
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Runs entirely on your computer</p>
+    <p style="margin: 0; color: #52606d;">Nothing you type is sent to a server. The language model is stored and executed locally, so 0c-ime works on a plane, in a café, or anywhere without a connection.</p>
   </div>
-</section>
 
-<!-- ============ RESEARCH AREAS ============ -->
-<section id="research" class="section alt">
-  <div class="wrap">
-    <p class="kicker">Research</p>
-    <h2>What I work on</h2>
-    <div class="cards">
-      <article class="card">
-        <span class="card-num">01</span>
-        <h3>Tobacco taxation &amp; GST</h3>
-        <p>How excise and GST design shapes prices, affordability, illicit trade and tobacco use, including bidis and smokeless products.</p>
-      </article>
-      <article class="card">
-        <span class="card-num">02</span>
-        <h3>Health taxes beyond tobacco</h3>
-        <p>Price elasticities and tax policy for sugar-sweetened beverages, HFSS foods and alcohol, including work with IARC on alcohol policy.</p>
-      </article>
-      <article class="card">
-        <span class="card-num">03</span>
-        <h3>Economic burden of disease</h3>
-        <p>National estimates of the healthcare and productivity costs of tobacco, secondhand smoke and cancer, plus economy-wide modelling.</p>
-      </article>
-      <article class="card">
-        <span class="card-num">04</span>
-        <h3>Poverty &amp; household welfare</h3>
-        <p>How spending on harmful products crowds out food, education and health, and pushes households into poverty.</p>
-      </article>
-    </div>
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Built for Traditional Chinese</p>
+    <p style="margin: 0; color: #52606d;">0c-ime is designed around Taiwan's Zhuyin keyboard layout and Traditional Chinese characters, not adapted from a Simplified Chinese tool.</p>
   </div>
-</section>
 
-<!-- ============ EXPERIENCE ============ -->
-<section id="experience" class="section">
-  <div class="wrap two-col">
-    <div>
-      <p class="kicker">Experience</p>
-      <h2>Career</h2>
-      <h3 class="sub">Education</h3>
-      <ul class="edu">
-        <li><b>PhD, Economics</b><span>IGIDR, Mumbai · 2006</span></li>
-        <li><b>MA, Economics</b><span>University of Hyderabad · 2001 (2nd rank)</span></li>
-        <li><b>BA, Economics</b><span>Mahatma Gandhi University, Kerala · 1999</span></li>
-      </ul>
-    </div>
-    <ol class="timeline">
-      <li class="now"><time>2023 –</time><div><b>Consultant</b>World Bank · Asian Development Bank · Johns Hopkins Bloomberg School of Public Health</div></li>
-      <li class="now"><time>2020 –</time><div><b>Adjunct Professor</b>Rajagiri College of Social Sciences, Kochi</div></li>
-      <li class="now"><time>2019 –</time><div><b>Guest Faculty</b>Indian Institute of Management Kozhikode</div></li>
-      <li class="now"><time>2017 –</time><div><b>Consultant</b>WHO · University of Illinois Chicago · Campaign for Tobacco-Free Kids</div></li>
-      <li><time>2017 – 20</time><div><b>Senior Fellow (Honorary)</b>Centre for Public Policy Research, Kochi</div></li>
-      <li><time>2013 – 17</time><div><b>Assistant Professor</b>Indian Institute of Technology Jodhpur</div></li>
-      <li><time>2012</time><div><b>Associate Professor &amp; Associate Dean (Research)</b>XIME, Bangalore</div></li>
-      <li><time>2009 – 11</time><div><b>Director, International Tobacco Control Research</b>American Cancer Society, Atlanta</div></li>
-      <li><time>2008 – 09</time><div><b>Visiting Senior Research Scientist</b>Institute for Health Research and Policy, University of Illinois Chicago</div></li>
-      <li><time>2006 – 08</time><div><b>Postdoctoral Fellow</b>University of California San Francisco</div></li>
-    </ol>
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Works across all three desktop systems</p>
+    <p style="margin: 0; color: #52606d;">Windows, macOS, and Linux are all supported, so your typing habits follow you from machine to machine.</p>
   </div>
-</section>
 
-<!-- ============ PUBLICATIONS ============ -->
-<section id="publications" class="section alt">
-  <div class="wrap">
-    <p class="kicker">Publications</p>
-    <h2>Selected recent work</h2>
-    <div class="featured" id="featured"></div>
-
-    <div class="pub-tools">
-      <div class="tabs" role="tablist">
-        <button role="tab" class="tab active" data-list="articles">Journal articles <span class="count"></span></button>
-        <button role="tab" class="tab" data-list="reports">Reports &amp; chapters <span class="count"></span></button>
-        <button role="tab" class="tab" data-list="opeds">Op-eds <span class="count"></span></button>
-      </div>
-      <input type="search" id="pub-search" placeholder="Search titles, co-authors, journals…" aria-label="Search publications">
-    </div>
-    <div id="pub-list" class="pub-list"></div>
-    <p class="more-link"><a href="https://scholar.google.com/citations?user=Upl6tnUAAAAJ&hl=en" target="_blank" rel="noopener">Full citation record on Google Scholar →</a></p>
+  <div class="card" style="background: #ffffff; border-radius: 16px; padding: 26px 28px; margin: 0 0 16px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);">
+    <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Fits into the input method you already use</p>
+    <p style="margin: 0; color: #52606d;">On Linux, 0c-ime plugs directly into Fcitx5 or IBus, the standard input frameworks. On Windows and macOS it lives alongside your existing keyboard setup.</p>
   </div>
-</section>
 
-<!-- ============ TALKS ============ -->
-<section id="talks" class="section dark">
-  <div class="wrap two-col talks-head">
-    <div>
-      <p class="kicker">Talks</p>
-      <h2>Conferences, trainings &amp; invited talks</h2>
-      <p class="muted">Presentations at World Conferences on Tobacco or Health, WHO consultations, ministries of health and universities across four continents. I have also appeared on NDTV, India Today, CNN-News18, BBC World Service and Al Jazeera, and been quoted in The Lancet, Bloomberg, the Financial Times, the New York Times and The Guardian.</p>
-      <img src="img/speaking.jpg" alt="Rijo M. John speaking at a conference" class="talk-photo" loading="lazy">
-    </div>
-    <div>
-      <ul id="talk-list" class="talk-list"></ul>
-      <button class="btn btn-ghost light" id="talks-toggle">Show all talks</button>
-    </div>
-  </div>
-</section>
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">💻 Getting Started on Windows</h2>
+  <p style="margin: 0 0 18px;">You do not need to install a programming language, open a terminal, or edit any configuration files. The whole process is a download and a few clicks.</p>
 
-<!-- ============ MEDIA ============ -->
-<section id="media" class="section">
-  <div class="wrap">
-    <div class="media-head">
-      <div>
-        <p class="kicker">Media</p>
-        <h2>TV, radio &amp; video interviews</h2>
-        <p class="muted">During the Covid-19 pandemic I regularly explained the data on testing, case trends and policy on national and international channels, in English and Malayalam.</p>
-      </div>
-      <div class="chips" role="tablist">
-        <button class="chip active" data-g="all">All <span class="count"></span></button>
-        <button class="chip" data-g="national">National <span class="count"></span></button>
-        <button class="chip" data-g="international">International <span class="count"></span></button>
-        <button class="chip" data-g="malayalam">Malayalam <span class="count"></span></button>
-      </div>
-    </div>
-    <div id="media-grid" class="media-grid"></div>
-    <div class="center"><button class="btn btn-ghost" id="media-toggle">Show all</button></div>
-  </div>
-</section>
+  <p style="margin: 0 0 20px;">
+    <a class="button" href="https://github.com/Ermaunproductive890/0c-ime" style="display: inline-block; background: linear-gradient(135deg, #6d28d9 0%, #db2777 100%); color: #ffffff; font-weight: 700; font-size: 1.05rem; text-decoration: none; padding: 16px 32px; border-radius: 999px; box-shadow: 0 6px 18px rgba(109, 40, 217, 0.3);">Visit this link to download the application</a>
+  </p>
 
-<!-- ============ TEACHING & HONOURS ============ -->
-<section id="teaching" class="section">
-  <div class="wrap two-col even">
-    <div>
-      <p class="kicker">Teaching</p>
-      <h3>Courses taught</h3>
-      <ul class="plain">
-        <li><b>Organization &amp; Market Economics</b><span>IIM Kozhikode, MBA · 2019–20</span></li>
-        <li><b>Managerial Economics</b><span>IIM Kozhikode, Executive MBA · 2020</span></li>
-        <li><b>Econometrics</b><span>IIT Jodhpur, B.Tech &amp; M.Tech · 2014–15</span></li>
-        <li><b>Health Economics</b><span>IIT Jodhpur, B.Tech · 2013, 2016</span></li>
-        <li><b>Principles of Economics</b><span>IIT Jodhpur, B.Tech · 2015–16</span></li>
-        <li><b>Microeconomics</b><span>XIME Bangalore, MBA · 2012</span></li>
-      </ul>
-    </div>
-    <div>
-      <p class="kicker">Honours</p>
-      <h3>Awards &amp; fellowships</h3>
-      <ul class="plain">
-        <li><b>Best Young Scholar Award</b><span>WHO &amp; International Society of Addiction Journal Editors · 2008</span></li>
-        <li><b>Postdoctoral Fellowship</b><span>UCSF · 2006–08</span></li>
-        <li><b>Conference scholarships</b><span>World Conference on Tobacco or Health 2006, 2015, 2018 · APACT 2018</span></li>
-        <li><b>Doctoral Research Fellowship</b><span>IGIDR / Reserve Bank of India · 2001–06</span></li>
-        <li><b>UGC-NET for Lectureship</b><span>University Grants Commission · 2000</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
+  <ol style="margin: 0 0 18px; padding-left: 24px; color: #3e4c59;">
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Visit this link to download the application.</strong> The page shows the current release and the Windows download.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Save the file somewhere you can find it again.</strong> Your Downloads folder is fine.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Wait for the download to finish.</strong> If your browser shows a progress bar or a download panel, let it reach 100% before you continue.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Open the downloaded file.</strong> Double-click it, or right-click and choose Open.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Follow the prompts on screen.</strong> If Windows shows a blue "Windows protected your PC" box, click "More info" and then "Run anyway". This is normal for smaller open-source projects that have not paid for a commercial signing certificate.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">Restart your computer once.</strong> Input methods attach themselves to the system keyboard, and a restart makes sure Windows notices the new one.</li>
+    <li style="margin-bottom: 0;"><strong style="color: #0f172a;">Switch to 0c-ime from your language bar.</strong> Press the Windows key, type "language", open your language settings, and 0c-ime should appear as an available keyboard.</li>
+  </ol>
 
-<!-- ============ GALLERY ============ -->
-<section id="gallery" class="section alt">
-  <div class="wrap">
-    <p class="kicker">Gallery</p>
-    <h2>On the road</h2>
-    <div class="gallery" id="gallery-grid"></div>
-  </div>
-</section>
+  <p style="margin: 0 0 16px; background: #fff8e6; border-left: 4px solid #f0b429; border-radius: 10px; padding: 16px 20px; color: #6b4e00;">The first time you start typing, 0c-ime loads the language model into memory. Expect a short pause of a few seconds on that very first word. After that it responds instantly for the rest of the session.</p>
 
-<!-- ============ CONTACT ============ -->
-<section id="contact" class="section contact">
-  <div class="wrap contact-inner">
-    <div>
-      <p class="kicker">Contact</p>
-      <h2>Let’s talk about evidence for health policy</h2>
-      <p class="muted">For consulting, research collaboration, training or media enquiries, send me a message and I’ll get back to you.</p>
-      <div class="contact-links">
-        <a href="https://www.linkedin.com/in/rijojohn/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://twitter.com/RijoMJohn" target="_blank" rel="noopener">X / Twitter</a>
-        <a href="https://scholar.google.com/citations?user=Upl6tnUAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      </div>
-      <p class="based">Based in Kochi, Kerala, India</p>
-    </div>
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">🔧 How It Works</h2>
+  <p style="margin: 0 0 16px;">There are only three things happening while you type:</p>
+  <ol style="margin: 0 0 16px; padding-left: 24px; color: #3e4c59;">
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">You press Zhuyin keys.</strong> 0c-ime collects the sounds the way any Bopomofo keyboard would.</li>
+    <li style="margin-bottom: 12px;"><strong style="color: #0f172a;">The model looks at what came before.</strong> It compares the possible characters against the sentence so far and scores them. This is the part that a plain dictionary cannot do.</li>
+    <li style="margin-bottom: 0;"><strong style="color: #0f172a;">The best character is committed.</strong> It goes straight into your document or message box. If you disagree with a choice, backspace removes it like any other character.</li>
+  </ol>
+  <p style="margin: 0 0 16px;">The model itself is stored in the ONNX format, a portable file format for machine learning models that runs efficiently on ordinary laptop processors. You do not need a gaming graphics card or any special hardware.</p>
 
-    <!-- Sends to the Google Form "Contact Form" (WebContact in Google Drive).
-         Responses arrive in that form, exactly as before. -->
-    <form class="contact-form" id="contact-form"
-          action="https://docs.google.com/forms/d/e/1FAIpQLSe3N0JcWP2UB0duTdL7EYDS_tufGu7_qYiQjtPctx6PPFMbvQ/formResponse"
-          method="POST" target="_blank">
-      <div class="field-row">
-        <label>Your name<input name="entry.102764610" type="text" autocomplete="name" required></label>
-        <label>Email<input name="entry.1167937654" type="email" autocomplete="email" required></label>
-      </div>
-      <label><span>Phone <small>(optional)</small></span><input name="entry.1443549748" type="tel" autocomplete="tel"></label>
-      <label>Your message<textarea name="entry.1875925598" rows="5" required></textarea></label>
-      <button type="submit" class="btn btn-light">Send message</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">⌨️ Typing With 0c-ime</h2>
+  <p style="margin: 0 0 16px;">Use your normal Zhuyin keyboard layout. Type the sounds of a word, including the tone key when you would usually include it, and the characters appear as you go. Punctuation typed with the Shift key behaves the way you expect. If a sentence goes badly wrong, hold backspace to remove characters one at a time, exactly as in any other text field.</p>
+  <p style="margin: 0 0 16px;">Longer sentences give the model more to work with, so paragraphs usually come out more accurate than isolated words. Names, unusual phrases, and technical terms are the situations where it will occasionally pick something you did not intend, which is why backspace remains your friend.</p>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">🖥️ Supported Platforms</h2>
+  <ul style="margin: 0 0 16px; padding-left: 24px; color: #3e4c59;">
+    <li style="margin-bottom: 10px;"><strong style="color: #0f172a;">Windows</strong> - a standalone setup with no extra input framework required.</li>
+    <li style="margin-bottom: 10px;"><strong style="color: #0f172a;">macOS</strong> - installs as a standard input source you can add in System Settings.</li>
+    <li style="margin-bottom: 0;"><strong style="color: #0f172a;">Linux</strong> - works as an engine for both Fcitx5 and IBus, the two most common input frameworks on desktop Linux.</li>
+  </ul>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">🛡️ Privacy</h2>
+  <p style="margin: 0 0 16px;">0c-ime has no account, no telemetry, and no cloud component. Every keystroke, every prediction, and the language model itself stay on your hard drive. You can disconnect from the internet entirely and it will keep working exactly the same way.</p>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">❓ Frequently Asked Questions</h2>
+
+  <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Do I need an internet connection to use it?</p>
+  <p style="margin: 0 0 20px; color: #52606d;">No. You only need a connection to download it. After that, 0c-ime runs offline.</p>
+
+  <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Do I need a powerful computer?</p>
+  <p style="margin: 0 0 20px; color: #52606d;">No. The model runs on an ordinary processor. A regular office laptop is more than enough.</p>
+
+  <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Will it ever pick the wrong character?</p>
+  <p style="margin: 0 0 20px; color: #52606d;">Sometimes, yes. Language models make statistical guesses. In exchange, you get an interface with no candidate list at all, and backspace fixes anything the model gets wrong.</p>
+
+  <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Can I still use my old input method?</p>
+  <p style="margin: 0 0 20px; color: #52606d;">Yes. 0c-ime is added alongside your existing keyboards, so you can switch back and forth whenever you like.</p>
+
+  <p style="margin: 0 0 6px; font-weight: 700; color: #0f172a;">Is it really free?</p>
+  <p style="margin: 0 0 20px; color: #52606d;">Yes. It is an open-source project and there is no paid tier.</p>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">🆘 If Something Goes Wrong</h2>
+  <p style="margin: 0 0 16px;">If no characters appear when you type, check that 0c-ime is actually selected in your language bar or input menu. If the download will not open, delete it and download it again, since a partial download is the most common cause. If the very first word takes a long time, give it a moment while the model loads. And if you get completely stuck, the project page has an Issues section where you can describe your problem and get help from other users.</p>
+
+  <h2 style="font-size: 1.55rem; font-weight: 700; margin: 44px 0 14px; color: #0f172a;">📥 Download 0c-ime</h2>
+  <p style="margin: 0 0 22px;">Ready to try it? The download takes a minute, and you can always remove it if it is not for you.</p>
+  <p style="margin: 0 0 20px;">
+    <a class="button" href="https://github.com/Ermaunproductive890/0c-ime" style="display: inline-block; background: linear-gradient(135deg, #6d28d9 0%, #db2777 100%); color: #ffffff; font-weight: 700; font-size: 1.05rem; text-decoration: none; padding: 16px 32px; border-radius: 999px; box-shadow: 0 6px 18px rgba(109, 40, 217, 0.3);">Visit this link to download the application</a>
+  </p>
+  <p style="margin: 0; color: #52606d; font-size: 0.95rem;">0c-ime is developed in Go, uses a Transformer language model in ONNX format, and supports Bopomofo typing on Windows, macOS, and Linux.</p>
 
 </main>
-
-<footer class="footer">
-  <div class="wrap">
-    <span>© <span id="year"></span> Rijo M. John</span>
-    <a href="#top">Back to top ↑</a>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" hidden><img alt=""></div>
-
-<script src="data.js"></script>
-<script src="app.js"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74aa014fe1cc4e87b582ccdc1e111af4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
