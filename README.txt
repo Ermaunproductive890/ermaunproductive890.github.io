@@ -15,6 +15,12 @@ TO ADD A NEW PAPER / OP-ED / TALK / INTERVIEW
   For a YouTube interview, put the video id (the part after watch?v=) in yt.
   Add  featured: true  to an article to show it as a highlight card (keep it to 4).
 
+TO ADD A GALLERY PHOTO
+  Keep the original in Website/Photos/Gallery, named with the event, place
+  and year (e.g. "World Bank Health Tax workshop - Delhi - 2023.JPG").
+  A 1000 px wide JPEG copy goes in img/gallery, and one line in the
+  gallery list at the end of data.js gives its file name and caption.
+
 TO VIEW LOCALLY
   Double-click index.html. Fonts need an internet connection.
 

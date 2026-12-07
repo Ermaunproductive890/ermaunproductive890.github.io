@@ -102,6 +102,9 @@
   sections.forEach(s => io.observe(s));
   addEventListener("scroll", () => $(".nav").classList.toggle("scrolled", scrollY > 10), { passive: true });
 
+  /* ---- gallery ---- */
+  $("#gallery-grid").innerHTML = SITE.gallery.map(g => `<figure><img src="img/gallery/${esc(g.f)}" alt="${esc(g.alt || g.c || "Rijo M. John at work")}" loading="lazy">${g.c ? `<figcaption>${esc(g.c)}</figcaption>` : ""}</figure>`).join("");
+
   /* ---- reveal on scroll ---- */
   const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } }), { threshold: 0.08 });
   $$(".card, .feat, .gallery figure").forEach(el => { el.classList.add("reveal"); rv.observe(el); });

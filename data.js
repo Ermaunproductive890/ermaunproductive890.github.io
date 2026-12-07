@@ -199,4 +199,27 @@ const SITE = {
     { d: "2020-06-12", o: "Manorama News", lang: "Malayalam", yt: "nGyAmHouZGk", g: "malayalam" },
     { d: "2020-06-09", o: "Asianet News Hour", lang: "Malayalam", topic: "Debate", yt: "hQK8-qKDzEw", g: "malayalam" },
   ],
+  /* ---------------- Photo gallery ----------------
+     Originals live in Website/Photos/Gallery. The web-sized copy
+     (1000 px wide) goes in img/gallery. "c" is the caption (optional).
+     Photos appear in this order. */
+  gallery: [
+    { f: "bangkok-e4h-2026.jpg", c: "Economics for Health Regional Meeting · Bangkok · 2026" },
+    { f: "trivandrum-cancer-conclave-2025.jpg", c: "Kerala Cancer Conclave · Trivandrum · 2025" },
+    { f: "colombo-tclp-2024.jpg", c: "Tobacco Control Leadership Program · Colombo · 2024" },
+    { f: "delhi-wb-healthtax-2023.jpg", c: "World Bank Health Tax Workshop · Delhi · 2023" },
+    { f: "colombo-wb-healthtax-2023.jpg", c: "World Bank Health Tax Workshop · Colombo · 2023" },
+    { f: "kochi-amrita-2023.jpg", c: "Amrita International Public Health Conference · Kochi · 2023" },
+    { f: "madurai-dphicon-2023.jpg", c: "DPHICON · Madurai · 2023" },
+    { f: "ieg-2023.jpg", c: "IEG · 2023" },
+    { f: "g16.jpg", alt: "Speaking at a podium" },
+    { f: "g08.jpg", c: "Bali · 2018", alt: "APACT conference, Bali, 2018" },
+    { f: "g03.jpg", c: "Belgrade · 2019", alt: "Training in Belgrade, Serbia, 2019" },
+    { f: "g10.jpg", c: "Jakarta · 2019", alt: "Training at University of Indonesia, Jakarta, 2019" },
+    { f: "g05.jpg", c: "Noida · 2017", alt: "Smokeless tobacco consultation, Noida, 2017" },
+    { f: "g14.jpg", alt: "Rijo M. John at a meeting" },
+    { f: "g11.jpg", c: "Jakarta · 2019", alt: "Jakarta, 2019" },
+    { f: "g01.jpg", alt: "Rijo M. John presenting at a national consultation" },
+    { f: "g06.jpg", c: "Noida · 2017", alt: "Smokeless tobacco consultation, Noida, 2017" },
+  ],
 };
